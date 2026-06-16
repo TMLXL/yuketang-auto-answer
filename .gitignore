@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 浏览器用户数据（含 Cookie、缓存等隐私信息）
+edge_profile/
+
+# 运行时生成的截图
+screenshots/
+
+# 环境变量（API Key 等敏感信息）
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
